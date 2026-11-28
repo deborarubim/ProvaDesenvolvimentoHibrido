@@ -1,0 +1,30 @@
+# dependencias
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# credenciais (nunca enviar para o GitHub)
+src/services/firebaseConfig.js
+.env
+.env*
+!.env.example
+
+# chaves nativas
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# logs e sistema
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+.DS_Store
+Thumbs.db
