@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Débora Gomes
+- Matricula: 1250115474
 
 ## Como rodar
 
